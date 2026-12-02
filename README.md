@@ -1,5 +1,8 @@
 # 3D Particle Renderer
 
+HEAVILY VIBECODED!! i will be revisiting this one day to work on this myself
+i actually know nothing about the semantics of c++ or cmake, but i do want to learn it.
+
 An intermediate C++ project for learning **OpenGL** and **CUDA** through the lens of real-time 3D particle simulation and rendering.
 
 This is a personal learning journey — a hands-on way to build intuition for graphics programming, GPU computing, and modern C++ while shipping something visually satisfying.
