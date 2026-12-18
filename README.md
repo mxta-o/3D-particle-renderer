@@ -87,8 +87,6 @@ These are the areas worth brushing up on before diving in:
 
 ## Development Roadmap
 
-Work through the phases in order — each one builds on the last and gives you something you can see and interact with.
-
 ### Phase 1 — Foundation (CPU only, no CUDA yet)
 - [ ] Set up CMake project linking GLFW and GLAD
 - [ ] Open a window and clear it to a solid color
